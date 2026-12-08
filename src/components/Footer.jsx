@@ -8,7 +8,7 @@ function Footer() {
           &copy; {new Date().getFullYear()} Adventure Island Excursions 
         </p>
         <p className="footer__text footer__text--small">
-          Adventure is fictional. All excursions, prices, and details are
+          Adventure Island is fictional. All excursions, prices, and details are
           made up.
         </p>
       </div>
