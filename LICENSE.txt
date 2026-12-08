@@ -1,0 +1,40 @@
+LICENSES AND ATTRIBUTIONS
+=========================
+
+BOAT TOUR IMAGE
+---------------
+File:         boat-tour.jpg
+Title:        2 people riding on white and red inflatable boat on blue sea during daytime
+Photographer: JONATH JO (@jonath_jo)
+              https://unsplash.com/@jonath_jo
+Source:       https://unsplash.com/photos/2-people-riding-on-white-and-red-inflatable-boat-on-blue-sea-during-daytime-uAhhyqtjfLc
+License:      Unsplash License (https://unsplash.com/license)
+              Free to use, including for commercial and non-commercial
+              projects, with no permission required. Attribution is not
+              required but is given here as a courtesy to the photographer.
+
+
+ATV TOUR IMAGE
+--------------
+File:         atv-tour.jpg
+Title:        Man and woman riding on ATV
+Photographer: ELIEVAN JUNIOR (@ejr189)
+              https://unsplash.com/@ejr189
+Source:       https://unsplash.com/photos/man-and-woman-riding-on-atv-V-shjVYbphI
+License:      Unsplash License (https://unsplash.com/license)
+              Free to use, including for commercial and non-commercial
+              projects, with no permission required. Attribution is not
+              required but is given here as a courtesy to the photographer.
+
+
+ZIP-LINE IMAGE
+--------------
+File:         zipline.jpg
+Title:        A woman on a zip line in the jungle
+Photographer: LISA MARIE THECK (@lisa_marie_theck)
+              https://unsplash.com/@lisa_marie_theck
+Source:       https://unsplash.com/photos/a-woman-on-a-zip-line-in-the-jungle-akR-1957oQA
+License:      Unsplash License (https://unsplash.com/license)
+              Free to use, including for commercial and non-commercial
+              projects, with no permission required. Attribution is not
+              required but is given here as a courtesy to the photographer.
